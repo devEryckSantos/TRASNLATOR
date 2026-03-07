@@ -1,0 +1,7 @@
+# pip install -r requirements.txt
+python-docx
+streamlit
+requests
+beautifulsoup4
+openai
+langchain-openai

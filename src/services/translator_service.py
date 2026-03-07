@@ -1,5 +1,3 @@
-import re
-
 import requests, os
 from numpy import full
 import streamlit as st
